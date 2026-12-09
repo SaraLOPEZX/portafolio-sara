@@ -10,10 +10,13 @@ export default function Hero() {
         <p className="hero-role">{profile.role}</p>
         <p className="hero-value">{profile.value}</p>
         <p className="copy hero-intro">{profile.introduction}</p>
+        <ul className="hero-credentials" role="list" aria-label="Credenciales">
+          {profile.credentials.map((credential) => <li key={credential}>{credential}</li>)}
+        </ul>
         <div className="actions">
           <a href="#proyectos" className="button primary">Explorar mis proyectos <span aria-hidden="true">↗</span></a>
-          <a href="#contacto" className="button secondary">Contáctame</a>
-          <a href={profile.cv} className="button secondary" download>Descargar CV</a>
+          <a href={profile.cv} className="button resume-button" download>Descargar CV <span aria-hidden="true">↓</span></a>
+          <a href="#contacto" className="text-link">Contáctame</a>
         </div>
         <p className="location"><span aria-hidden="true">⌖</span> {profile.location} · {profile.availability}</p>
       </div>

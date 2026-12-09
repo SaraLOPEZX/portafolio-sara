@@ -11,8 +11,9 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/sara-l%C3%B3pez-3508a6225',
   github: 'https://github.com/SaraLOPEZX',
   availability: 'Disponibilidad inmediata',
-  value: 'Analizo problemas, estructuro soluciones y desarrollo experiencias digitales centradas en las personas.',
-  introduction: 'Estudiante de Análisis y Desarrollo de Software del SENA en etapa productiva. Tengo experiencia laboral en desarrollo web y automatización, y me interesa seguir creciendo en frontend, análisis funcional y bases de datos.',
+  value: 'Transformo necesidades en soluciones digitales funcionales, intuitivas y centradas en las personas.',
+  introduction: 'Cuento con experiencia en desarrollo web empresarial, automatización con inteligencia artificial, análisis de requerimientos y bases de datos. Actualmente curso la etapa productiva de Análisis y Desarrollo de Software del SENA.',
+  credentials: ['Inglés B1 certificado', 'Talento Tech – MinTIC'],
   contact: 'Me interesa participar en proyectos donde pueda aportar mis capacidades de análisis, desarrollo de software, organización y trabajo colaborativo, mientras continúo fortaleciendo mis conocimientos profesionales.',
 }
 
@@ -41,61 +42,55 @@ export const pillars = [
 
 export const skillGroups = [
   {
-    title: "Programación y desarrollo web",
-    icon: "⌘",
-    skills: ["Java","Python","HTML5","CSS3","JavaScript","React","Vite","C# (conocimientos complementarios)","Diseño responsive"],
+    title: 'Desarrollo de software',
+    icon: '⌘',
+    description: 'Construcción de interfaces y funcionalidades web.',
+    skills: ['Java', 'Python', 'HTML5', 'CSS3', 'JavaScript', 'React', 'Vite', 'C# (conocimiento complementario)', 'Diseño responsive'],
   },
   {
-    title: "Backend y bases de datos",
-    icon: "▤",
-    skills: ["Node.js","Express","Integración de API","Fundamentos de API REST","SQL","PostgreSQL","MongoDB","Supabase","Modelado y estructuración de datos"],
+    title: 'Backend y datos',
+    icon: '▤',
+    description: 'Integración de servicios y estructuración de información.',
+    skills: ['Node.js', 'Express', 'Integración de API', 'Fundamentos de API REST', 'SQL', 'PostgreSQL', 'MongoDB', 'Supabase', 'Modelado de datos'],
   },
   {
-    title: "Inteligencia artificial y automatización",
-    icon: "✦",
+    title: 'Inteligencia artificial y automatización',
+    icon: '✦',
+    description: 'Integración de asistentes inteligentes y automatización de procesos.',
     groups: [
-      {
-        "label": "Automatización e integración",
-        "skills": [
-          "n8n",
-          "Agentes conversacionales",
-          "Automatización de flujos",
-          "Integración de asistentes de IA en aplicaciones web"
-        ]
-      },
-      {
-        "label": "Desarrollo asistido por IA",
-        "skills": [
-          "Claude",
-          "OpenAI Codex"
-        ]
-      }
+      { label: 'Automatización e integración', skills: ['n8n', 'Agentes conversacionales', 'Automatización de flujos', 'Integración de asistentes de IA'] },
+      { label: 'Desarrollo asistido por IA', skills: ['Claude', 'OpenAI Codex'] },
     ],
   },
   {
-    title: "Análisis y diseño de software",
-    icon: "◇",
-    skills: ["Levantamiento de requerimientos","Análisis funcional","Casos de uso","Diagramas UML","Modelado de procesos","Reglas de negocio","Flujos normales y alternativos","Prototipado de interfaces"],
+    title: 'Análisis y diseño',
+    icon: '◇',
+    description: 'Transformación de necesidades en soluciones funcionales.',
+    skills: ['Levantamiento de requerimientos', 'Análisis funcional', 'Casos de uso', 'Diagramas UML', 'Modelado de procesos', 'Reglas de negocio', 'Prototipado de interfaces'],
   },
   {
-    title: "Calidad de software",
-    icon: "✓",
-    note: "Conocimientos y actividades de formación",
-    skills: ["Diseño de casos de prueba","Pruebas funcionales","Planificación de pruebas de integración","Criterios de aceptación","Reporte de defectos","Identificación de riesgos"],
+    title: 'Calidad de software',
+    icon: '✓',
+    description: 'Validación funcional y cumplimiento de requerimientos.',
+    note: 'Conocimientos y práctica formativa',
+    skills: ['Diseño de casos de prueba', 'Pruebas funcionales', 'Planificación de pruebas de integración', 'Criterios de aceptación', 'Reporte de defectos', 'Identificación de riesgos'],
   },
   {
-    title: "Herramientas y gestión de proyectos",
-    icon: "↗",
-    skills: ["Git","GitHub","Visual Studio Code","Postman","Figma","StarUML","Trello","Liderazgo de equipos","Organización de actividades","Gestión de tareas","Seguimiento de proyectos","Trabajo colaborativo"],
+    title: 'Gestión y herramientas',
+    icon: '↗',
+    description: 'Colaboración, organización y seguimiento del desarrollo.',
+    skills: ['Git', 'GitHub', 'Visual Studio Code', 'Postman', 'Figma', 'StarUML', 'Trello', 'Liderazgo de equipos', 'Gestión de tareas', 'Trabajo colaborativo'],
   },
 ]
 
+export const strengths = ['Java', 'Python', 'HTML', 'CSS', 'Análisis funcional', 'Liderazgo de equipos']
+
 export const process = [
-  ['Comprender', 'Identificar el problema y las necesidades de los usuarios.'],
-  ['Analizar', 'Definir requerimientos, actores, reglas de negocio y alcance funcional.'],
-  ['Diseñar', 'Estructurar procesos, interfaces, datos y flujos de interacción.'],
-  ['Construir', 'Desarrollar funcionalidades y transformar los requerimientos en soluciones digitales.'],
-  ['Validar', 'Diseñar pruebas, identificar errores y evaluar el cumplimiento de los requisitos.'],
+  { title: 'Comprender el problema', category: 'Descubrimiento', icon: '◎', description: 'Identifico las necesidades de los usuarios, el contexto y los objetivos de la solución.' },
+  { title: 'Definir los requerimientos', category: 'Análisis funcional', icon: '≡', description: 'Organizo funcionalidades, reglas de negocio, casos de uso y alcance.' },
+  { title: 'Diseñar la solución', category: 'Diseño funcional', icon: '◇', description: 'Modelo los datos, estructuro procesos y prototipo las interfaces.' },
+  { title: 'Construir e integrar', category: 'Implementación', icon: '⌘', description: 'Desarrollo funcionalidades, conecto servicios y utilizo herramientas de automatización cuando aportan valor.' },
+  { title: 'Validar y mejorar', category: 'Calidad y mejora continua', icon: '✓', description: 'Compruebo los requerimientos, identifico errores y aplico mejoras a partir de los resultados.' },
 ]
 
 export const experiences = [

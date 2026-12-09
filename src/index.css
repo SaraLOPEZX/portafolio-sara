@@ -53,6 +53,10 @@
   .hero-value { @apply max-w-lg text-lg font-medium leading-relaxed; }
   .copy { @apply leading-relaxed text-muted; }
   .hero-intro { @apply max-w-xl; }
+  .hero .text-link { @apply inline-flex min-h-11 items-center; }
+  .hero-credentials { @apply flex flex-wrap gap-2; }
+  .hero-credentials li { @apply rounded-full border border-line bg-white/75 px-3 py-1 text-sm font-medium text-accent; }
+  .resume-button { @apply border border-lilac bg-lavender text-accent hover:border-accent hover:bg-white; }
   .actions { @apply flex flex-wrap items-center gap-3; }
   .button { @apply inline-flex min-h-11 max-w-full items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-colors; }
   .primary { @apply bg-accent text-white hover:bg-ink; }
@@ -77,18 +81,37 @@
   .skill-grid { @apply grid items-start gap-4 md:grid-cols-2 lg:grid-cols-3; }
   .experience-list { @apply grid gap-4 border-l-2 border-lilac pl-3 sm:pl-5; }
   .experience-type { @apply bg-lavender; }
-  .skill-panel { @apply grid content-start justify-items-start gap-4 p-5; }
+  .skill-panel { @apply grid content-start justify-items-start gap-3 p-5 transition-colors hover:border-lilac; }
   .skill-panel h3 { @apply text-base font-semibold; }
   .skill-icon { @apply grid size-9 place-items-center rounded-lg bg-lavender text-lg font-semibold text-accent; }
   .tag { @apply max-w-full rounded-lg bg-lavender px-2.5 py-1 text-sm font-medium text-ink; overflow-wrap: anywhere; }
   .skill-panel:nth-child(3n+2) .skill-icon { @apply bg-blush; }
   .skill-panel:nth-child(3n) .skill-icon { @apply bg-mint; }
 
-  .process { @apply grid gap-3 lg:grid-cols-5; }
-  .process li { @apply grid content-start gap-2 rounded-xl border border-line bg-white p-4; }
-  .step-number { @apply font-display text-sm font-semibold text-accent; }
-  .process h3 { @apply font-semibold; }
-  .process p { @apply text-sm; }
+  .strengths { @apply flex flex-wrap items-center gap-x-5 gap-y-3 rounded-2xl border border-line bg-lavender/45 px-5 py-4; }
+  .strengths h3 { @apply text-sm font-semibold text-accent; }
+  .strengths ul { @apply flex flex-wrap gap-x-3 gap-y-2 text-sm font-medium text-ink; }
+  .strengths li { @apply inline-flex items-center gap-2; }
+  .strengths li::before { content: ''; @apply size-1.5 shrink-0 rounded-full bg-violet; }
+
+  .process { @apply grid gap-5 lg:grid-cols-5 lg:gap-4; }
+  .process li:not(:last-child)::before {
+    content: '';
+    @apply absolute bg-lilac;
+    inset: 1.375rem auto -2.625rem calc(1.375rem - 1px);
+    width: 2px;
+  }
+  .process li { @apply relative grid min-w-0 grid-cols-[2.75rem_minmax(0,1fr)] items-start gap-3 lg:grid-cols-1; }
+  .process-icon { @apply relative z-1 grid size-11 place-items-center rounded-full border border-lilac bg-lavender font-sans text-xl font-semibold text-accent; }
+  .process-copy { @apply grid content-start gap-2 rounded-xl border border-line bg-white p-4 lg:h-full; }
+  .step-number { @apply text-xs font-semibold leading-relaxed text-accent; }
+  .process h3 { @apply text-base font-semibold leading-snug; }
+  .process .copy { @apply text-sm; }
+
+  @media (min-width: 64rem) {
+    .process li:not(:last-child)::before { inset: calc(1.375rem - 1px) -2.375rem auto 1.375rem; width: auto; height: 2px; }
+    .process li { grid-template-rows: auto 1fr; }
+  }
 
   .project-groups { @apply grid gap-9; }
   .group-heading { @apply mb-4 text-xl font-semibold tracking-tight; }
