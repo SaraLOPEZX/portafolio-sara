@@ -11,8 +11,8 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/sara-l%C3%B3pez-3508a6225',
   github: 'https://github.com/SaraLOPEZX',
   availability: 'Disponibilidad inmediata',
-  value: 'Transformo necesidades en soluciones digitales funcionales, intuitivas y centradas en las personas.',
-  introduction: 'Cuento con experiencia en desarrollo web empresarial, automatización con inteligencia artificial, análisis de requerimientos y bases de datos. Actualmente curso la etapa productiva de Análisis y Desarrollo de Software del SENA.',
+  value: 'Transformo necesidades en soluciones digitales centradas en las personas.',
+  introduction: 'Experiencia en desarrollo web, automatización con IA, análisis de requerimientos y bases de datos. En etapa productiva del SENA.',
   credentials: ['Inglés B1 certificado', 'Talento Tech – MinTIC'],
   contact: 'Me interesa participar en proyectos donde pueda aportar mis capacidades de análisis, desarrollo de software, organización y trabajo colaborativo, mientras continúo fortaleciendo mis conocimientos profesionales.',
 }
