@@ -28,8 +28,8 @@ export const sections = [
 ]
 
 export const about = [
-  'Me gusta entender el problema y escuchar a quienes usarán la solución. En el SENA he aprendido a convertir esas necesidades en requisitos claros, organizar procesos y desarrollar aplicaciones útiles.',
-  'En Talento Tech lideré un equipo que creó una plataforma sobre energías renovables con un asistente de IA. Participé en el frontend y en la estructuración de la base de datos.',
+  'Soy curiosa y organizada. Cuando enfrento un problema, me gusta hacer preguntas, ordenar las ideas y convertirlas en pasos claros. Disfruto ver cómo una idea se vuelve útil para las personas.',
+  'En equipo, tomo la iniciativa para aclarar prioridades, coordinar tareas y encontrar soluciones en conjunto.',
 ]
 
 export const pillars = [
