@@ -1,10 +1,11 @@
-import { about, education, languages, pillars, process, skillGroups, strengths } from '../data/portfolio.js'
+import { about, education, languages, pillars, process } from '../data/portfolio.js'
 import { projects } from '../data/projects.js'
 import Contact from './Contact.jsx'
 import Experience from './Experience.jsx'
 import Hero from './Hero.jsx'
 import ProjectCard from './ProjectCard.jsx'
 import Section from './Section.jsx'
+import Skills from './Skills.jsx'
 import TagList from './TagList.jsx'
 
 export default function Home() {
@@ -25,31 +26,7 @@ export default function Home() {
         </div>
       </Section>
       <Experience />
-      <Section id="habilidades" title="Tecnologías y competencias" intro="Combino programación, análisis funcional y automatización para construir soluciones de software.">
-        <div className="skill-grid">
-          {skillGroups.map(({ title, icon, description, skills, groups, note }) => (
-            <article className="panel skill-panel" key={title}>
-              <span className="skill-icon" aria-hidden="true">{icon}</span>
-              <div className="grid gap-1">
-                <h3>{title}</h3>
-                <p className="copy text-sm">{description}</p>
-              </div>
-              {note && <p className="copy text-sm">{note}</p>}
-              {skills && <TagList items={skills} />}
-              {groups?.map(({ label, skills: groupSkills }) => (
-                <div className="tag-group" key={label}>
-                  <h4 className="text-sm font-semibold">{label}</h4>
-                  <TagList items={groupSkills} />
-                </div>
-              ))}
-            </article>
-          ))}
-        </div>
-        <aside className="strengths" aria-labelledby="strengths-title">
-          <h3 id="strengths-title">Fortalezas principales</h3>
-          <ul role="list">{strengths.map((strength) => <li key={strength}>{strength}</li>)}</ul>
-        </aside>
-      </Section>
+      <Skills />
       <Section id="metodologia" title="De la idea a la solución" intro="Mi enfoque combina análisis, diseño, desarrollo y validación para transformar necesidades en soluciones funcionales.">
         <ol className="process" role="list">
           {process.map(({ title, category, icon, description }, index) => (

@@ -40,51 +40,6 @@ export const pillars = [
   ['Calidad e innovación', 'Diseño de estrategias de prueba, identificación de riesgos e interés en la integración de inteligencia artificial y automatizaciones.'],
 ]
 
-export const skillGroups = [
-  {
-    title: 'Desarrollo de software',
-    icon: '⌘',
-    description: 'Construcción de interfaces y funcionalidades web.',
-    skills: ['Java', 'Python', 'HTML5', 'CSS3', 'JavaScript', 'React', 'Vite', 'C# (conocimiento complementario)', 'Diseño responsive'],
-  },
-  {
-    title: 'Backend y datos',
-    icon: '▤',
-    description: 'Integración de servicios y estructuración de información.',
-    skills: ['Node.js', 'Express', 'Integración de API', 'Fundamentos de API REST', 'SQL', 'PostgreSQL', 'MongoDB', 'Supabase', 'Modelado de datos'],
-  },
-  {
-    title: 'Inteligencia artificial y automatización',
-    icon: '✦',
-    description: 'Integración de asistentes inteligentes y automatización de procesos.',
-    groups: [
-      { label: 'Automatización e integración', skills: ['n8n', 'Agentes conversacionales', 'Automatización de flujos', 'Integración de asistentes de IA'] },
-      { label: 'Desarrollo asistido por IA', skills: ['Claude', 'OpenAI Codex'] },
-    ],
-  },
-  {
-    title: 'Análisis y diseño',
-    icon: '◇',
-    description: 'Transformación de necesidades en soluciones funcionales.',
-    skills: ['Levantamiento de requerimientos', 'Análisis funcional', 'Casos de uso', 'Diagramas UML', 'Modelado de procesos', 'Reglas de negocio', 'Prototipado de interfaces'],
-  },
-  {
-    title: 'Calidad de software',
-    icon: '✓',
-    description: 'Validación funcional y cumplimiento de requerimientos.',
-    note: 'Conocimientos y práctica formativa',
-    skills: ['Diseño de casos de prueba', 'Pruebas funcionales', 'Planificación de pruebas de integración', 'Criterios de aceptación', 'Reporte de defectos', 'Identificación de riesgos'],
-  },
-  {
-    title: 'Gestión y herramientas',
-    icon: '↗',
-    description: 'Colaboración, organización y seguimiento del desarrollo.',
-    skills: ['Git', 'GitHub', 'Visual Studio Code', 'Postman', 'Figma', 'StarUML', 'Trello', 'Liderazgo de equipos', 'Gestión de tareas', 'Trabajo colaborativo'],
-  },
-]
-
-export const strengths = ['Java', 'Python', 'HTML', 'CSS', 'Análisis funcional', 'Liderazgo de equipos']
-
 export const process = [
   { title: 'Comprender el problema', category: 'Descubrimiento', icon: '◎', description: 'Identifico las necesidades de los usuarios, el contexto y los objetivos de la solución.' },
   { title: 'Definir los requerimientos', category: 'Análisis funcional', icon: '≡', description: 'Organizo funcionalidades, reglas de negocio, casos de uso y alcance.' },
