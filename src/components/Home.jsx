@@ -1,6 +1,7 @@
-import { about, education, experience, languages, pillars, process, skillGroups } from '../data/portfolio.js'
+import { about, education, languages, pillars, process, skillGroups } from '../data/portfolio.js'
 import { projects } from '../data/projects.js'
 import Contact from './Contact.jsx'
+import Experience from './Experience.jsx'
 import Hero from './Hero.jsx'
 import ProjectCard from './ProjectCard.jsx'
 import Section from './Section.jsx'
@@ -23,20 +24,21 @@ export default function Home() {
           </div>
         </div>
       </Section>
-      <Section id="experiencia" title="Experiencia profesional">
-        <article className="panel education-card">
-          <p className="eyebrow">{experience.company} · {experience.period}</p>
-          <h3>{experience.role}</h3>
-          <ul className="detail-list">{experience.contributions.map((contribution) => <li key={contribution}>{contribution}</li>)}</ul>
-        </article>
-      </Section>
+      <Experience />
       <Section id="habilidades" title="Habilidades técnicas y profesionales" intro="Trabajo con mayor confianza en Java, Python, HTML y CSS. También tengo práctica en análisis, desarrollo, calidad y colaboración.">
         <div className="skill-grid">
-          {skillGroups.map(({ title, icon, skills }) => (
+          {skillGroups.map(({ title, icon, skills, groups, note }) => (
             <article className="panel skill-panel" key={title}>
               <span className="skill-icon" aria-hidden="true">{icon}</span>
               <h3>{title}</h3>
-              <TagList items={skills} />
+              {note && <p className="copy text-sm">{note}</p>}
+              {skills && <TagList items={skills} />}
+              {groups?.map(({ label, skills: groupSkills }) => (
+                <div className="tag-group" key={label}>
+                  <h4 className="text-sm font-semibold">{label}</h4>
+                  <TagList items={groupSkills} />
+                </div>
+              ))}
             </article>
           ))}
         </div>

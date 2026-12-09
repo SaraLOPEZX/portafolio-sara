@@ -1,24 +1,50 @@
-# Portafolio de Sara Londoño López
+# Portafolio profesional de Sara Londoño López
 
-Portafolio en español construido con React, JavaScript, Vite y Tailwind CSS.
+Portafolio de desarrollo de software junior que reúne mi experiencia en desarrollo web y automatización, mi formación y los proyectos en los que he participado. Su objetivo es mostrar mis aportes técnicos y facilitar el contacto profesional.
+
+## Tecnologías
+
+React, JavaScript, Vite y Tailwind CSS. Oxlint se usa para revisar el código.
+
+## Contenido y estado
+
+- Experiencia laboral en Blue Components y experiencia técnica en Talento Tech y el SENA.
+- Competencias agrupadas en seis áreas, formación académica e idiomas.
+- Casos de estudio con rutas y galerías propias para EPS EGCM, Energías Renovables, TaskBoard y CRM Comercial.
+- TaskBoard y CRM Comercial están en planeación. El portafolio está funcional y en actualización.
+- Contacto y descarga de la hoja de vida junior en PDF.
 
 ## Ejecutar en local
 
-Desde la carpeta `portfolio`, ejecuta en PowerShell:
+Desde la raíz de este repositorio, con una versión de Node.js compatible con Vite:
 
 ```powershell
-npm.cmd install
+npm.cmd ci
 npm.cmd run dev
 ```
 
-Abre la dirección que indica Vite. Para revisar el código y generar la versión de producción, ejecuta `npm.cmd run lint` y `npm.cmd run build`.
+Abre la dirección que Vite indique en la terminal. Para revisar el código, generar la compilación y previsualizarla:
 
-## Organización
+```powershell
+npm.cmd run lint
+npm.cmd run build
+npm.cmd run preview
+```
 
-- `src/App.jsx` selecciona la vista principal o el caso de estudio según la ruta.
-- `src/components` contiene las secciones, tarjetas, navegación y galería.
-- `src/data/portfolio.js` contiene perfil, metodología, formación y habilidades.
-- `src/data/projects.js` contiene los casos de estudio y sus referencias visuales. Cada caso usa una ruta `/proyectos/<slug>`.
-- `src/index.css` contiene los tokens de diseño de Tailwind y los estilos compartidos.
+## Estructura
 
-Para servir el resultado de `dist` en un alojamiento estático, configura la redirección interna de las rutas de navegación a `index.html`. Para actualizar el CV, edita el HTML dentro de `cv/` y ejecuta `./cv/exportar.ps1` con Chrome o Edge instalado. El PDF se genera en `public/` y Vite lo copia a `dist/`. Usa únicamente evidencia visual revisada para las galerías.
+- `src/components/` contiene las vistas, secciones y componentes reutilizables.
+- `src/data/` centraliza el perfil, las competencias, la experiencia y los casos de estudio.
+- `src/assets/` reúne las imágenes. `src/index.css` define el sistema visual.
+- `public/` contiene el PDF público y el favicon.
+- `cv/` conserva la fuente editable. Para regenerar el PDF ejecuta `./cv/exportar.ps1` en Windows con Chrome o Edge instalado.
+
+## Publicación
+
+El build se genera en `dist/`. Configura el alojamiento para servir `index.html` al abrir rutas de proyectos directamente y servir los archivos estáticos desde sus rutas. Añade aquí la URL del portafolio cuando esté publicada.
+
+## Contacto profesional
+
+- [Correo](mailto:saraandlopez20@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/sara-l%C3%B3pez-3508a6225)
+- [GitHub](https://github.com/SaraLOPEZX)
