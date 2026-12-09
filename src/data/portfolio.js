@@ -28,9 +28,8 @@ export const sections = [
 ]
 
 export const about = [
-  'Me gusta comprender primero el problema antes de comenzar a desarrollar una solución. Mi formación en Análisis y Desarrollo de Software en el SENA me ha permitido fortalecer habilidades de pensamiento lógico, análisis de requerimientos, modelado de procesos y desarrollo de aplicaciones.',
-  'Complementé mi formación con un bootcamp de programación en Talento Tech, donde asumí el liderazgo de un equipo de trabajo y participé en la construcción de una plataforma web sobre energías renovables. Esta experiencia me permitió fortalecer mis habilidades de organización, trabajo colaborativo, desarrollo frontend y estructuración de bases de datos, además de participar en un proyecto que incorporó inteligencia artificial.',
-  'Me interesa participar en las diferentes etapas del ciclo de vida del software, desde la identificación de necesidades y la planificación de una solución hasta su construcción y validación. Disfruto organizar ideas, comprender procesos y encontrar maneras de utilizar la tecnología para resolver problemas reales.',
+  'Me gusta entender el problema y escuchar a quienes usarán la solución. En el SENA he aprendido a convertir esas necesidades en requisitos claros, organizar procesos y desarrollar aplicaciones útiles.',
+  'En Talento Tech lideré un equipo que creó una plataforma sobre energías renovables con un asistente de IA. Participé en el frontend y en la estructuración de la base de datos.',
 ]
 
 export const pillars = [
