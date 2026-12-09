@@ -39,9 +39,11 @@ npm.cmd run preview
 - `public/` contiene el PDF público y el favicon.
 - `cv/` conserva la fuente editable. Para regenerar el PDF ejecuta `./cv/exportar.ps1` en Windows con Chrome o Edge instalado.
 
-## Publicación
+## Publicación en Vercel
 
-El build se genera en `dist/`. Configura el alojamiento para servir `index.html` al abrir rutas de proyectos directamente y servir los archivos estáticos desde sus rutas. Añade aquí la URL del portafolio cuando esté publicada.
+En tu cuenta personal Hobby, importa `SaraLOPEZX/portafolio-sara` desde GitHub. Usa el preset **Vite**, la raíz del repositorio (`./`), Node.js **24.x**, `npm ci` para instalar dependencias, `npm run build` para compilar y `dist` como directorio de salida. El proyecto no requiere variables de entorno. Selecciona `main` como rama de producción para que los cambios enviados a esa rama se desplieguen automáticamente.
+
+`vercel.json` sirve `index.html` al abrir directamente los cuatro casos de estudio y deja el PDF y las imágenes en sus rutas estáticas. Si se añade un caso de estudio con una nueva ruta, añade también su regla en ese archivo.
 
 ## Contacto profesional
 

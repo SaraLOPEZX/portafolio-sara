@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/proyectos/eps-egcm",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/energias-renovables",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/taskboard",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/crm-comercial",
+      "destination": "/index.html"
+    }
+  ]
+}
